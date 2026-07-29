@@ -49,6 +49,8 @@ A curated list of **52+** awesome Next.js resources, libraries, tools and projec
 - [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss) — Utility-first CSS framework widely used with Next.js.
 - [Lucide Icons](https://github.com/lucide-icons/lucide) — Beautiful and consistent icon set for React applications.
 
+- [Payload Components](https://www.payload-components.xyz) — 67 MIT Payload CMS blocks for Payload v3 + Next.js 15/16, installed as owned source with automated Pages, renderer, types, and admin import-map wiring.
+
 ## Authentication
 
 - [Auth.js](https://github.com/nextauthjs/next-auth) — Authentication for Next.js with OAuth, credentials and more.
